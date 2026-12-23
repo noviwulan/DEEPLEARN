@@ -1,0 +1,545 @@
+text,intent,language,is_synthetic
+"Permisi, Saya ingin mengetahui posisi pesanan ORD-2087. Ya.",cek_status_pesanan,id,True
+"Tolong, Saya perlu mengganti data profil di aplikasi. Ya.",ubah_data_akun,id,True
+Bagaimana cara cancel order ORD-1042? Bisa dibantu?,batalkan_pesanan,id,True
+"Tolong, Bagaimana proses pengembalian uang saya? Ya.",pengembalian_dana,id,True
+Ada bagian yang rusak pada barang yang baru datang. Bisa dibantu?,produk_rusak,id,True
+Saya menerima produk cacat dari pesanan ORD-6480. Ya.,produk_rusak,id,True
+"Tolong, Produk yang saya terima dalam kondisi rusak. Ya.",produk_rusak,id,True
+"Halo, Bagaimana cara mengganti alamat email akun? Mohon informasinya.",ubah_data_akun,id,True
+Bagaimana cara cek status pesanan ORD-2087? Ya.,cek_status_pesanan,id,True
+"Halo, Apakah alamat akun bisa diperbarui? Bisa dibantu?",ubah_data_akun,id,True
+"Halo, Produk yang saya terima dalam kondisi rusak. Bisa dibantu?",produk_rusak,id,True
+"Halo, Apakah pesanan ORD-4261 masih bisa diedit? Ya.",ubah_pesanan,id,True
+"Permisi, Tolong arahkan saya ke layanan pelanggan. Ya.",hubungi_layanan_pelanggan,id,True
+"Mohon bantuannya, Uang saya belum kembali setelah pembatalan ORD-2087. Ya.",pengembalian_dana,id,True
+"Permisi, Saldo sudah terpotong tetapi pembayaran gagal. Terima kasih.",pembayaran_gagal,id,True
+"Halo, Apakah pesanan ORD-2087 masih bisa diedit?",ubah_pesanan,id,True
+"Halo, Tolong jelaskan cara mengubah nama profil saya. Mohon informasinya.",ubah_data_akun,id,True
+"Permisi, Tolong bantu cek status refund transaksi ORD-4261. Bisa dibantu?",pengembalian_dana,id,True
+"Tolong, Kurir apa yang bisa digunakan untuk mengirim ke Medan?",informasi_pengiriman,id,True
+Kenapa transaksi dengan transfer bank tidak berhasil? Mohon informasinya.,pembayaran_gagal,id,True
+"Halo, Warna produk yang dikirim tidak sesuai deskripsi. Bisa dibantu?",produk_tidak_sesuai,id,True
+"Halo, Tolong jelaskan cara mengubah nama profil saya. Bisa dibantu?",ubah_data_akun,id,True
+"Halo, Saya ingin mengetahui estimasi pengiriman ke Makassar. Terima kasih.",informasi_pengiriman,id,True
+"Permisi, Tolong bantu revisi detail order ORD-6480. Ya.",ubah_pesanan,id,True
+"Tolong, Pesanan ORD-6480 sekarang sudah sampai mana? Terima kasih.",cek_status_pesanan,id,True
+"Tolong, Akun saya tidak bisa dibuka setelah memasukkan kata sandi.",masalah_login,id,True
+Saya perlu mengganti data profil di aplikasi. Mohon informasinya.,ubah_data_akun,id,True
+"Halo, Tolong arahkan saya ke layanan pelanggan.",hubungi_layanan_pelanggan,id,True
+Barang datang pecah dan tidak bisa digunakan. Terima kasih.,produk_rusak,id,True
+"Permisi, Saya perlu mengganti data profil di aplikasi. Terima kasih.",ubah_data_akun,id,True
+"Permisi, Tolong jelaskan cara mengubah nama profil saya. Ya.",ubah_data_akun,id,True
+"Mohon bantuannya, Barang yang datang tidak sesuai dengan pesanan. Bisa dibantu?",produk_tidak_sesuai,id,True
+"Halo, Apakah ada nomor layanan pelanggan yang bisa dihubungi? Bisa dibantu?",hubungi_layanan_pelanggan,id,True
+"Mohon bantuannya, Apakah ada nomor layanan pelanggan yang bisa dihubungi? Ya.",hubungi_layanan_pelanggan,id,True
+Apakah alamat akun bisa diperbarui?,ubah_data_akun,id,True
+Apakah alamat akun bisa diperbarui? Ya.,ubah_data_akun,id,True
+"Tolong, Barang datang pecah dan tidak bisa digunakan. Mohon informasinya.",produk_rusak,id,True
+"Mohon bantuannya, Di mana saya bisa mengirim keluhan ke tim support? Terima kasih.",hubungi_layanan_pelanggan,id,True
+"Permisi, Berapa biaya ongkir ke Makassar?",informasi_pengiriman,id,True
+"Tolong, Tolong batalkan transaksi dengan nomor ORD-5374. Ya.",batalkan_pesanan,id,True
+"Tolong, Bagaimana cara cek status pesanan ORD-1042? Bisa dibantu?",cek_status_pesanan,id,True
+"Mohon bantuannya, Barang datang pecah dan tidak bisa digunakan. Mohon informasinya.",produk_rusak,id,True
+"Tolong, Berapa lama waktu pengiriman ke Semarang? Terima kasih.",informasi_pengiriman,id,True
+"Halo, Kenapa saya selalu gagal masuk ke aplikasi? Bisa dibantu?",masalah_login,id,True
+"Halo, Warna produk yang dikirim tidak sesuai deskripsi.",produk_tidak_sesuai,id,True
+"Permisi, Saya menerima produk yang berbeda dari yang dibeli. Ya.",produk_tidak_sesuai,id,True
+"Saya salah memilih produk untuk pesanan ORD-6480, bagaimana mengubahnya?",ubah_pesanan,id,True
+"Tolong, Paket sampai, tetapi produknya tidak berfungsi. Mohon informasinya.",produk_rusak,id,True
+"Halo, Apakah saya bisa membayar menggunakan kartu debit? Ya.",metode_pembayaran,id,True
+Muncul pesan gagal ketika saya membayar pesanan. Mohon informasinya.,pembayaran_gagal,id,True
+"Tolong, Bisa bantu lihat perkembangan pesanan ORD-2087? Bisa dibantu?",cek_status_pesanan,id,True
+"Mohon bantuannya, Saya ingin tahu pilihan pembayaran di aplikasi. Mohon informasinya.",metode_pembayaran,id,True
+"Tolong, Apakah pesanan ORD-5374 masih bisa diedit?",ubah_pesanan,id,True
+"Permisi, Saya ingin mengetahui posisi pesanan ORD-1042.",cek_status_pesanan,id,True
+"Halo, Bisa bantu lihat perkembangan pesanan ORD-2087? Mohon informasinya.",cek_status_pesanan,id,True
+Kurir apa yang bisa digunakan untuk mengirim ke Bandung? Ya.,informasi_pengiriman,id,True
+"Tolong, Saya menerima produk cacat dari pesanan ORD-3159. Ya.",produk_rusak,id,True
+"Halo, Di mana saya bisa mengirim keluhan ke tim support?",hubungi_layanan_pelanggan,id,True
+"Produk yang saya terima keliru, bagaimana solusinya?",produk_tidak_sesuai,id,True
+"Mohon bantuannya, Apakah tersedia pengiriman ke Semarang? Bisa dibantu?",informasi_pengiriman,id,True
+"Halo, Kenapa saya selalu gagal masuk ke aplikasi? Ya.",masalah_login,id,True
+"Mohon bantuannya, Tolong cek status order saya yang nomor ORD-3159. Ya.",cek_status_pesanan,id,True
+"Halo, Kenapa transaksi dengan virtual account tidak berhasil? Bisa dibantu?",pembayaran_gagal,id,True
+"Halo, Apakah alamat akun bisa diperbarui? Terima kasih.",ubah_data_akun,id,True
+"Tolong, Bisa bantu lihat perkembangan pesanan ORD-1042? Terima kasih.",cek_status_pesanan,id,True
+"Tolong, Ada bagian yang rusak pada barang yang baru datang. Mohon informasinya.",produk_rusak,id,True
+"Mohon bantuannya, Bagaimana cara cancel order ORD-6480? Bisa dibantu?",batalkan_pesanan,id,True
+"Halo, Kurir apa yang bisa digunakan untuk mengirim ke Surabaya? Bisa dibantu?",informasi_pengiriman,id,True
+"Mohon bantuannya, Pesanan ORD-2087 sekarang sudah sampai mana? Ya.",cek_status_pesanan,id,True
+"Mohon bantuannya, Isi paket saya tidak cocok dengan detail pesanan ORD-6480. Ya.",produk_tidak_sesuai,id,True
+Tolong cek status order saya yang nomor ORD-4261. Terima kasih.,cek_status_pesanan,id,True
+"Tolong, Saya tidak bisa login ke akun saya. Ya.",masalah_login,id,True
+"Mohon bantuannya, Bagaimana proses pengembalian uang saya? Bisa dibantu?",pengembalian_dana,id,True
+Apakah ada nomor layanan pelanggan yang bisa dihubungi? Bisa dibantu?,hubungi_layanan_pelanggan,id,True
+Saya menerima produk yang berbeda dari yang dibeli. Terima kasih.,produk_tidak_sesuai,id,True
+"Permisi, Tolong cek status order saya yang nomor ORD-2087. Terima kasih.",cek_status_pesanan,id,True
+"Permisi, Isi paket saya tidak cocok dengan detail pesanan ORD-5374. Bisa dibantu?",produk_tidak_sesuai,id,True
+"Permisi, Bagaimana cara memilih metode pembayaran virtual account?",metode_pembayaran,id,True
+"Permisi, Saya ingin membatalkan pesanan ORD-3159. Ya.",batalkan_pesanan,id,True
+"Tolong, Produk yang saya terima dalam kondisi rusak. Bisa dibantu?",produk_rusak,id,True
+"Permisi, Bagaimana cara mengganti alamat email akun? Ya.",ubah_data_akun,id,True
+"Permisi, Bagaimana cara cek status pesanan ORD-2087? Mohon informasinya.",cek_status_pesanan,id,True
+"Permisi, Bagaimana proses pengembalian uang saya? Terima kasih.",pengembalian_dana,id,True
+Bagaimana cara cancel order ORD-6480? Mohon informasinya.,batalkan_pesanan,id,True
+"Permisi, Pembayaran saya gagal saat menggunakan kartu kredit. Bisa dibantu?",pembayaran_gagal,id,True
+Di mana saya bisa mengirim keluhan ke tim support?,hubungi_layanan_pelanggan,id,True
+Akun saya tidak bisa dibuka setelah memasukkan kata sandi.,masalah_login,id,True
+"Mohon bantuannya, Apakah saya bisa membayar menggunakan transfer bank?",metode_pembayaran,id,True
+Pembayaran saya gagal saat menggunakan QRIS. Bisa dibantu?,pembayaran_gagal,id,True
+"Tolong, Bagaimana cara cancel order ORD-4261? Bisa dibantu?",batalkan_pesanan,id,True
+"Halo, Saya ingin tahu pilihan pembayaran di aplikasi. Bisa dibantu?",metode_pembayaran,id,True
+"Permisi, Apakah pesanan ORD-2087 masih bisa dibatalkan? Bisa dibantu?",batalkan_pesanan,id,True
+"Mohon bantuannya, Tolong bantu cek status refund transaksi ORD-3159. Bisa dibantu?",pengembalian_dana,id,True
+"Permisi, Apakah alamat akun bisa diperbarui?",ubah_data_akun,id,True
+"Tolong, Tolong cek status order saya yang nomor ORD-1042. Bisa dibantu?",cek_status_pesanan,id,True
+"Mohon bantuannya, Bagaimana cara mengganti alamat email akun? Terima kasih.",ubah_data_akun,id,True
+"Mohon bantuannya, Saya ingin memperbarui nomor telepon yang terdaftar. Ya.",ubah_data_akun,id,True
+Bagaimana proses pengembalian uang saya? Ya.,pengembalian_dana,id,True
+"Halo, Bisa bantu lihat perkembangan pesanan ORD-6480?",cek_status_pesanan,id,True
+"Tolong, Kenapa saya selalu gagal masuk ke aplikasi?",masalah_login,id,True
+"Mohon bantuannya, Tolong jelaskan cara mengubah nama profil saya. Terima kasih.",ubah_data_akun,id,True
+"Mohon bantuannya, Bagaimana cara memilih metode pembayaran QRIS?",metode_pembayaran,id,True
+Bagaimana cara cancel order ORD-2087? Terima kasih.,batalkan_pesanan,id,True
+"Tolong, Ada bagian yang rusak pada barang yang baru datang. Bisa dibantu?",produk_rusak,id,True
+"Tolong, Tolong batalkan transaksi dengan nomor ORD-2087. Ya.",batalkan_pesanan,id,True
+"Tolong, Uang saya belum kembali setelah pembatalan ORD-5374.",pengembalian_dana,id,True
+Bisakah saya mengganti jumlah barang di pesanan ORD-4261? Bisa dibantu?,ubah_pesanan,id,True
+"Permisi, Bagaimana cara cek status pesanan ORD-6480? Terima kasih.",cek_status_pesanan,id,True
+"Halo, Uang saya belum kembali setelah pembatalan ORD-4261. Mohon informasinya.",pengembalian_dana,id,True
+"Permisi, Bisa bantu lihat perkembangan pesanan ORD-4261? Bisa dibantu?",cek_status_pesanan,id,True
+Apakah pesanan ORD-5374 masih bisa diedit? Mohon informasinya.,ubah_pesanan,id,True
+"Permisi, Saldo sudah terpotong tetapi pembayaran gagal.",pembayaran_gagal,id,True
+"Permisi, Saya ingin tahu pilihan pembayaran di aplikasi. Bisa dibantu?",metode_pembayaran,id,True
+"Permisi, Kenapa transaksi dengan e-wallet tidak berhasil?",pembayaran_gagal,id,True
+"Permisi, Kenapa transaksi dengan e-wallet tidak berhasil? Ya.",pembayaran_gagal,id,True
+"Saya lupa kata sandi, bagaimana cara masuk kembali?",masalah_login,id,True
+"Tolong, Saya tidak bisa menyelesaikan pembayaran e-wallet. Ya.",pembayaran_gagal,id,True
+Apakah pesanan ORD-2087 masih bisa diedit? Terima kasih.,ubah_pesanan,id,True
+Saya mau mengubah pesanan ORD-4261.,ubah_pesanan,id,True
+"Mohon bantuannya, Saya menerima produk cacat dari pesanan ORD-5374. Ya.",produk_rusak,id,True
+"Permisi, Paket sampai, tetapi produknya tidak berfungsi. Ya.",produk_rusak,id,True
+Saya perlu mengganti data profil di aplikasi. Ya.,ubah_data_akun,id,True
+"Permisi, Muncul pesan gagal ketika saya membayar pesanan. Bisa dibantu?",pembayaran_gagal,id,True
+"Tolong, Saya tidak bisa login ke akun saya.",masalah_login,id,True
+"Mohon bantuannya, Bagaimana cara cek status pesanan ORD-3159? Ya.",cek_status_pesanan,id,True
+Bisakah saya mengganti jumlah barang di pesanan ORD-6480?,ubah_pesanan,id,True
+"Permisi, Barang yang datang tidak sesuai dengan pesanan. Mohon informasinya.",produk_tidak_sesuai,id,True
+"Permisi, Paket sampai, tetapi produknya tidak berfungsi.",produk_rusak,id,True
+"Tolong, Pesanan ORD-2087 sekarang sudah sampai mana?",cek_status_pesanan,id,True
+Apakah saya bisa membayar menggunakan QRIS?,metode_pembayaran,id,True
+"Permisi, Saya menerima produk yang berbeda dari yang dibeli. Bisa dibantu?",produk_tidak_sesuai,id,True
+"Halo, Pembayaran saya gagal saat menggunakan virtual account.",pembayaran_gagal,id,True
+"Mohon bantuannya, Saya tidak jadi membeli, mohon batalkan order ORD-5374. Terima kasih.",batalkan_pesanan,id,True
+"Tolong, Warna produk yang dikirim tidak sesuai deskripsi. Mohon informasinya.",produk_tidak_sesuai,id,True
+"Permisi, Akun saya tidak bisa dibuka setelah memasukkan kata sandi. Mohon informasinya.",masalah_login,id,True
+"Permisi, Di mana saya bisa mengirim keluhan ke tim support?",hubungi_layanan_pelanggan,id,True
+Di mana saya bisa mengirim keluhan ke tim support? Ya.,hubungi_layanan_pelanggan,id,True
+"Halo, Warna produk yang dikirim tidak sesuai deskripsi. Mohon informasinya.",produk_tidak_sesuai,id,True
+Barang yang datang tidak sesuai dengan pesanan. Mohon informasinya.,produk_tidak_sesuai,id,True
+Saya tidak bisa menyelesaikan pembayaran e-wallet. Mohon informasinya.,pembayaran_gagal,id,True
+Berapa lama waktu pengiriman ke Yogyakarta?,informasi_pengiriman,id,True
+"Halo, Tolong cek status order saya yang nomor ORD-4261. Ya.",cek_status_pesanan,id,True
+"Permisi, Apakah pesanan ORD-4261 masih bisa dibatalkan? Mohon informasinya.",batalkan_pesanan,id,True
+Saya tidak bisa menyelesaikan pembayaran e-wallet.,pembayaran_gagal,id,True
+"Permisi, Paket sampai, tetapi produknya tidak berfungsi. Mohon informasinya.",produk_rusak,id,True
+"Permisi, Metode pembayaran apa saja yang tersedia?",metode_pembayaran,id,True
+"Mohon bantuannya, Saya salah memilih produk untuk pesanan ORD-6480, bagaimana mengubahnya? Ya.",ubah_pesanan,id,True
+"Mohon bantuannya, Tolong bantu cek status refund transaksi ORD-1042. Mohon informasinya.",pengembalian_dana,id,True
+"Mohon bantuannya, Berapa lama waktu pengiriman ke Surabaya? Bisa dibantu?",informasi_pengiriman,id,True
+"Halo, Barang yang datang tidak sesuai dengan pesanan. Mohon informasinya.",produk_tidak_sesuai,id,True
+"Tolong, Apakah pesanan ORD-5374 masih bisa dibatalkan? Ya.",batalkan_pesanan,id,True
+"Halo, Produk yang saya terima dalam kondisi rusak. Mohon informasinya.",produk_rusak,id,True
+"Permisi, Saya tidak jadi membeli, mohon batalkan order ORD-5374. Mohon informasinya.",batalkan_pesanan,id,True
+"Permisi, Saya ingin mengetahui posisi pesanan ORD-3159.",cek_status_pesanan,id,True
+"Permisi, Saya ingin memperbarui nomor telepon yang terdaftar.",ubah_data_akun,id,True
+"Permisi, Saya tidak bisa login ke akun saya.",masalah_login,id,True
+"Halo, Warna produk yang dikirim tidak sesuai deskripsi. Ya.",produk_tidak_sesuai,id,True
+"Mohon bantuannya, Kurir apa yang bisa digunakan untuk mengirim ke Medan? Bisa dibantu?",informasi_pengiriman,id,True
+"Halo, Apakah saya bisa membayar menggunakan kartu kredit? Mohon informasinya.",metode_pembayaran,id,True
+"Halo, Muncul pesan gagal ketika saya membayar pesanan. Mohon informasinya.",pembayaran_gagal,id,True
+"Tolong, Saya ingin mengajukan refund untuk pesanan ORD-3159. Mohon informasinya.",pengembalian_dana,id,True
+"Permisi, Apakah alamat akun bisa diperbarui? Terima kasih.",ubah_data_akun,id,True
+"Halo, Barang datang pecah dan tidak bisa digunakan. Terima kasih.",produk_rusak,id,True
+"Tolong, Kapan dana untuk transaksi ORD-6480 dikembalikan?",pengembalian_dana,id,True
+"Tolong, Kode verifikasi login tidak saya terima. Ya.",masalah_login,id,True
+Kenapa transaksi dengan kartu debit tidak berhasil? Ya.,pembayaran_gagal,id,True
+"Mohon bantuannya, Bagaimana cara menghubungi customer service? Terima kasih.",hubungi_layanan_pelanggan,id,True
+"Tolong, Uang saya belum kembali setelah pembatalan ORD-1042. Ya.",pengembalian_dana,id,True
+"Permisi, Barang datang pecah dan tidak bisa digunakan.",produk_rusak,id,True
+"Permisi, Saya tidak bisa login ke akun saya. Mohon informasinya.",masalah_login,id,True
+Apakah pesanan ORD-5374 masih bisa diedit? Bisa dibantu?,ubah_pesanan,id,True
+"Mohon bantuannya, Pembayaran dengan QRIS tersedia atau tidak? Ya.",metode_pembayaran,id,True
+"Permisi, Tolong arahkan saya ke layanan pelanggan.",hubungi_layanan_pelanggan,id,True
+"Mohon bantuannya, Apakah pesanan ORD-1042 masih bisa diedit? Ya.",ubah_pesanan,id,True
+Muncul pesan gagal ketika saya membayar pesanan.,pembayaran_gagal,id,True
+"Permisi, Berapa biaya ongkir ke Semarang? Terima kasih.",informasi_pengiriman,id,True
+"Halo, Tolong arahkan saya ke layanan pelanggan. Terima kasih.",hubungi_layanan_pelanggan,id,True
+Saya ingin mengetahui estimasi pengiriman ke Medan. Terima kasih.,informasi_pengiriman,id,True
+"Permisi, Warna produk yang dikirim tidak sesuai deskripsi. Terima kasih.",produk_tidak_sesuai,id,True
+"Tolong, Bagaimana cara cancel order ORD-5374? Mohon informasinya.",batalkan_pesanan,id,True
+"Tolong, Saya ingin mengetahui posisi pesanan ORD-1042. Mohon informasinya.",cek_status_pesanan,id,True
+"Permisi, Apakah pesanan ORD-4261 masih bisa dibatalkan? Bisa dibantu?",batalkan_pesanan,id,True
+"Permisi, Apakah pesanan ORD-3159 masih bisa dibatalkan? Mohon informasinya.",batalkan_pesanan,id,True
+"Permisi, Bagaimana cara mengganti alamat email akun?",ubah_data_akun,id,True
+"Permisi, Tolong cek status order saya yang nomor ORD-6480.",cek_status_pesanan,id,True
+"Saya tidak jadi membeli, mohon batalkan order ORD-2087. Terima kasih.",batalkan_pesanan,id,True
+Tolong cek status order saya yang nomor ORD-5374.,cek_status_pesanan,id,True
+Apakah pesanan ORD-4261 masih bisa dibatalkan? Ya.,batalkan_pesanan,id,True
+"Permisi, Saya tidak jadi membeli, mohon batalkan order ORD-4261.",batalkan_pesanan,id,True
+Tolong jelaskan cara mengubah nama profil saya. Bisa dibantu?,ubah_data_akun,id,True
+"Halo, Bagaimana cara memilih metode pembayaran e-wallet? Terima kasih.",metode_pembayaran,id,True
+Bagaimana cara cancel order ORD-4261?,batalkan_pesanan,id,True
+"Saya lupa kata sandi, bagaimana cara masuk kembali? Mohon informasinya.",masalah_login,id,True
+"Mohon bantuannya, Akun saya tidak bisa dibuka setelah memasukkan kata sandi. Ya.",masalah_login,id,True
+Saya ingin berbicara dengan petugas bantuan. Mohon informasinya.,hubungi_layanan_pelanggan,id,True
+"Mohon bantuannya, Saya mau mengubah pesanan ORD-2087. Bisa dibantu?",ubah_pesanan,id,True
+"Permisi, Tolong bantu revisi detail order ORD-3159. Bisa dibantu?",ubah_pesanan,id,True
+"Permisi, Bagaimana cara cek status pesanan ORD-4261? Ya.",cek_status_pesanan,id,True
+"Permisi, Paket sampai, tetapi produknya tidak berfungsi. Bisa dibantu?",produk_rusak,id,True
+Saya mau mengubah pesanan ORD-1042.,ubah_pesanan,id,True
+"Tolong, Barang datang pecah dan tidak bisa digunakan. Ya.",produk_rusak,id,True
+"Tolong, Produk yang saya terima keliru, bagaimana solusinya? Ya.",produk_tidak_sesuai,id,True
+Bagaimana cara cek status pesanan ORD-2087?,cek_status_pesanan,id,True
+"Mohon bantuannya, Saya tidak jadi membeli, mohon batalkan order ORD-2087.",batalkan_pesanan,id,True
+"Mohon bantuannya, Tolong cek status order saya yang nomor ORD-6480. Terima kasih.",cek_status_pesanan,id,True
+"Halo, Pembayaran dengan kartu debit tersedia atau tidak?",metode_pembayaran,id,True
+"Tolong, Produk yang saya terima dalam kondisi rusak. Mohon informasinya.",produk_rusak,id,True
+Apakah tersedia pengiriman ke Makassar? Mohon informasinya.,informasi_pengiriman,id,True
+"Halo, Saya ingin membatalkan pesanan ORD-4261. Ya.",batalkan_pesanan,id,True
+Saya ingin tahu pilihan pembayaran di aplikasi. Bisa dibantu?,metode_pembayaran,id,True
+"Tolong, Kenapa saya selalu gagal masuk ke aplikasi? Ya.",masalah_login,id,True
+"Tolong, Saya ingin mengetahui estimasi pengiriman ke Bandung. Ya.",informasi_pengiriman,id,True
+"Permisi, Saya ingin mengajukan refund untuk pesanan ORD-4261. Bisa dibantu?",pengembalian_dana,id,True
+"Halo, Saya perlu mengganti data profil di aplikasi. Terima kasih.",ubah_data_akun,id,True
+"Tolong, Isi paket saya tidak cocok dengan detail pesanan ORD-5374. Terima kasih.",produk_tidak_sesuai,id,True
+Isi paket saya tidak cocok dengan detail pesanan ORD-2087.,produk_tidak_sesuai,id,True
+"Tolong, Metode pembayaran apa saja yang tersedia? Mohon informasinya.",metode_pembayaran,id,True
+"Saya lupa kata sandi, bagaimana cara masuk kembali? Bisa dibantu?",masalah_login,id,True
+"Permisi, Kenapa saya selalu gagal masuk ke aplikasi? Ya.",masalah_login,id,True
+"Permisi, Saya ingin tahu pilihan pembayaran di aplikasi.",metode_pembayaran,id,True
+"Tolong, Muncul pesan gagal ketika saya membayar pesanan. Mohon informasinya.",pembayaran_gagal,id,True
+"Tolong, Berapa biaya ongkir ke Yogyakarta? Ya.",informasi_pengiriman,id,True
+"Tolong, Kurir apa yang bisa digunakan untuk mengirim ke Semarang? Terima kasih.",informasi_pengiriman,id,True
+"Permisi, Isi paket saya tidak cocok dengan detail pesanan ORD-2087. Ya.",produk_tidak_sesuai,id,True
+"Tolong, Kapan dana untuk transaksi ORD-4261 dikembalikan? Ya.",pengembalian_dana,id,True
+"Mohon bantuannya, Bagaimana cara cancel order ORD-4261? Bisa dibantu?",batalkan_pesanan,id,True
+"Halo, Saya ingin berbicara dengan petugas bantuan. Bisa dibantu?",hubungi_layanan_pelanggan,id,True
+Saya ingin tahu pilihan pembayaran di aplikasi. Ya.,metode_pembayaran,id,True
+"Tolong, Saya menerima produk cacat dari pesanan ORD-6480. Mohon informasinya.",produk_rusak,id,True
+"Permisi, Tolong bantu revisi detail order ORD-5374.",ubah_pesanan,id,True
+"Halo, Tolong batalkan transaksi dengan nomor ORD-1042. Mohon informasinya.",batalkan_pesanan,id,True
+"Halo, Bisa bantu lihat perkembangan pesanan ORD-5374? Terima kasih.",cek_status_pesanan,id,True
+Bisa bantu lihat perkembangan pesanan ORD-2087?,cek_status_pesanan,id,True
+"Mohon bantuannya, Pembayaran dengan kartu debit tersedia atau tidak? Ya.",metode_pembayaran,id,True
+"Halo, Saya ingin mengajukan refund untuk pesanan ORD-1042. Bisa dibantu?",pengembalian_dana,id,True
+Tolong arahkan saya ke layanan pelanggan.,hubungi_layanan_pelanggan,id,True
+"Tolong, Paket sampai, tetapi produknya tidak berfungsi. Bisa dibantu?",produk_rusak,id,True
+"Halo, Saya ingin mengajukan refund untuk pesanan ORD-5374.",pengembalian_dana,id,True
+"Halo, Kenapa saya selalu gagal masuk ke aplikasi?",masalah_login,id,True
+"Mohon bantuannya, Tolong arahkan saya ke layanan pelanggan. Terima kasih.",hubungi_layanan_pelanggan,id,True
+"Mohon bantuannya, Saya ingin membatalkan pesanan ORD-3159. Ya.",batalkan_pesanan,id,True
+"Permisi, Bisakah saya mengganti jumlah barang di pesanan ORD-1042? Mohon informasinya.",ubah_pesanan,id,True
+"Halo, Di mana saya bisa mengirim keluhan ke tim support? Terima kasih.",hubungi_layanan_pelanggan,id,True
+"Halo, Kenapa transaksi dengan transfer bank tidak berhasil? Ya.",pembayaran_gagal,id,True
+"Permisi, Saya ingin berbicara dengan petugas bantuan. Terima kasih.",hubungi_layanan_pelanggan,id,True
+"Mohon bantuannya, Bagaimana cara mengganti alamat email akun? Mohon informasinya.",ubah_data_akun,id,True
+Saya ingin mengetahui estimasi pengiriman ke Medan. Ya.,informasi_pengiriman,id,True
+"Tolong, Akun saya tidak bisa dibuka setelah memasukkan kata sandi. Bisa dibantu?",masalah_login,id,True
+Saya ingin mengetahui estimasi pengiriman ke Yogyakarta. Bisa dibantu?,informasi_pengiriman,id,True
+"Tolong, Apakah ada nomor layanan pelanggan yang bisa dihubungi? Bisa dibantu?",hubungi_layanan_pelanggan,id,True
+"Mohon bantuannya, Kapan dana untuk transaksi ORD-5374 dikembalikan? Ya.",pengembalian_dana,id,True
+"Halo, Tolong batalkan transaksi dengan nomor ORD-4261. Bisa dibantu?",batalkan_pesanan,id,True
+"Tolong, Apakah pesanan ORD-4261 masih bisa diedit? Bisa dibantu?",ubah_pesanan,id,True
+"Tolong, Saldo sudah terpotong tetapi pembayaran gagal.",pembayaran_gagal,id,True
+"Tolong, Apakah pesanan ORD-6480 masih bisa diedit? Mohon informasinya.",ubah_pesanan,id,True
+"Permisi, Kode verifikasi login tidak saya terima. Terima kasih.",masalah_login,id,True
+"Tolong, Kapan dana untuk transaksi ORD-6480 dikembalikan? Mohon informasinya.",pengembalian_dana,id,True
+"Tolong, Saya salah memilih produk untuk pesanan ORD-3159, bagaimana mengubahnya? Terima kasih.",ubah_pesanan,id,True
+Saya tidak bisa menyelesaikan pembayaran kartu debit. Terima kasih.,pembayaran_gagal,id,True
+Uang saya belum kembali setelah pembatalan ORD-1042. Terima kasih.,pengembalian_dana,id,True
+"Tolong, Saya lupa kata sandi, bagaimana cara masuk kembali? Ya.",masalah_login,id,True
+"Halo, Apakah tersedia pengiriman ke Yogyakarta? Bisa dibantu?",informasi_pengiriman,id,True
+"Permisi, Bagaimana cara menghubungi customer service? Terima kasih.",hubungi_layanan_pelanggan,id,True
+Tolong bantu cek status refund transaksi ORD-5374. Terima kasih.,pengembalian_dana,id,True
+"Permisi, Produk yang saya terima keliru, bagaimana solusinya? Terima kasih.",produk_tidak_sesuai,id,True
+"Tolong, Saldo sudah terpotong tetapi pembayaran gagal. Bisa dibantu?",pembayaran_gagal,id,True
+"Halo, Pembayaran saya gagal saat menggunakan e-wallet. Ya.",pembayaran_gagal,id,True
+"Permisi, Kenapa saya selalu gagal masuk ke aplikasi? Bisa dibantu?",masalah_login,id,True
+"Halo, Saya menerima produk cacat dari pesanan ORD-3159. Bisa dibantu?",produk_rusak,id,True
+"Tolong, Saya menerima produk cacat dari pesanan ORD-5374. Mohon informasinya.",produk_rusak,id,True
+"Tolong, Isi paket saya tidak cocok dengan detail pesanan ORD-6480. Bisa dibantu?",produk_tidak_sesuai,id,True
+"Tolong, Uang saya belum kembali setelah pembatalan ORD-2087.",pengembalian_dana,id,True
+"Mohon bantuannya, Tolong jelaskan cara mengubah nama profil saya.",ubah_data_akun,id,True
+"Permisi, Saya mau mengubah pesanan ORD-1042.",ubah_pesanan,id,True
+"Permisi, Paket sampai, tetapi produknya tidak berfungsi. Terima kasih.",produk_rusak,id,True
+"Saya tidak jadi membeli, mohon batalkan order ORD-3159.",batalkan_pesanan,id,True
+"Mohon bantuannya, Saya lupa kata sandi, bagaimana cara masuk kembali? Bisa dibantu?",masalah_login,id,True
+"Halo, Saya ingin mengetahui estimasi pengiriman ke Semarang. Ya.",informasi_pengiriman,id,True
+Bagaimana cara cek status pesanan ORD-1042?,cek_status_pesanan,id,True
+Tolong bantu cek status refund transaksi ORD-6480. Mohon informasinya.,pengembalian_dana,id,True
+"Permisi, Apakah saya bisa membayar menggunakan kartu kredit?",metode_pembayaran,id,True
+"Tolong, Pembayaran dengan kartu kredit tersedia atau tidak? Bisa dibantu?",metode_pembayaran,id,True
+"Halo, Saya ingin membatalkan pesanan ORD-1042. Mohon informasinya.",batalkan_pesanan,id,True
+"Halo, Saya ingin mengetahui posisi pesanan ORD-4261. Mohon informasinya.",cek_status_pesanan,id,True
+"Permisi, Barang datang pecah dan tidak bisa digunakan. Ya.",produk_rusak,id,True
+"Mohon bantuannya, Bagaimana cara memilih metode pembayaran e-wallet? Ya.",metode_pembayaran,id,True
+"Permisi, Apakah tersedia pengiriman ke Medan? Terima kasih.",informasi_pengiriman,id,True
+"Permisi, Bisakah saya mengganti jumlah barang di pesanan ORD-6480? Mohon informasinya.",ubah_pesanan,id,True
+"Tolong, Metode pembayaran apa saja yang tersedia? Bisa dibantu?",metode_pembayaran,id,True
+Apakah saya bisa membayar menggunakan QRIS? Mohon informasinya.,metode_pembayaran,id,True
+"Mohon bantuannya, Berapa lama waktu pengiriman ke Bandung? Bisa dibantu?",informasi_pengiriman,id,True
+"Permisi, Saya ingin memperbarui nomor telepon yang terdaftar. Terima kasih.",ubah_data_akun,id,True
+"Permisi, Saya salah memilih produk untuk pesanan ORD-3159, bagaimana mengubahnya? Terima kasih.",ubah_pesanan,id,True
+"Tolong, Berapa biaya ongkir ke Surabaya?",informasi_pengiriman,id,True
+"Halo, Kenapa transaksi dengan kartu kredit tidak berhasil?",pembayaran_gagal,id,True
+"Halo, Isi paket saya tidak cocok dengan detail pesanan ORD-4261. Mohon informasinya.",produk_tidak_sesuai,id,True
+"Tolong, Kurir apa yang bisa digunakan untuk mengirim ke Medan? Bisa dibantu?",informasi_pengiriman,id,True
+Tolong jelaskan cara mengubah nama profil saya. Mohon informasinya.,ubah_data_akun,id,True
+"Halo, Saya ingin memperbarui nomor telepon yang terdaftar. Ya.",ubah_data_akun,id,True
+"Tolong, Saya ingin mengetahui posisi pesanan ORD-6480. Terima kasih.",cek_status_pesanan,id,True
+"Permisi, Warna produk yang dikirim tidak sesuai deskripsi.",produk_tidak_sesuai,id,True
+Saya ingin memperbarui nomor telepon yang terdaftar. Bisa dibantu?,ubah_data_akun,id,True
+"Permisi, Produk yang saya terima dalam kondisi rusak. Mohon informasinya.",produk_rusak,id,True
+"Tolong, Pesanan ORD-5374 sekarang sudah sampai mana? Mohon informasinya.",cek_status_pesanan,id,True
+"Halo, Produk yang saya terima keliru, bagaimana solusinya? Ya.",produk_tidak_sesuai,id,True
+"Tolong, Pembayaran dengan transfer bank tersedia atau tidak? Bisa dibantu?",metode_pembayaran,id,True
+Saya menerima produk yang berbeda dari yang dibeli.,produk_tidak_sesuai,id,True
+"Halo, Bisa bantu lihat perkembangan pesanan ORD-2087?",cek_status_pesanan,id,True
+"Halo, Saya ingin tahu pilihan pembayaran di aplikasi.",metode_pembayaran,id,True
+"Mohon bantuannya, Apakah tersedia pengiriman ke Bandung?",informasi_pengiriman,id,True
+"Mohon bantuannya, Saya ingin berbicara dengan petugas bantuan. Bisa dibantu?",hubungi_layanan_pelanggan,id,True
+Berapa lama waktu pengiriman ke Medan? Terima kasih.,informasi_pengiriman,id,True
+"Mohon bantuannya, Berapa biaya ongkir ke Bandung? Mohon informasinya.",informasi_pengiriman,id,True
+"Tolong, Bagaimana cara menghubungi customer service? Terima kasih.",hubungi_layanan_pelanggan,id,True
+Kapan dana untuk transaksi ORD-6480 dikembalikan? Bisa dibantu?,pengembalian_dana,id,True
+Bagaimana proses pengembalian uang saya? Mohon informasinya.,pengembalian_dana,id,True
+"Tolong, Tolong bantu revisi detail order ORD-5374. Terima kasih.",ubah_pesanan,id,True
+"Mohon bantuannya, Saya mau mengubah pesanan ORD-1042. Mohon informasinya.",ubah_pesanan,id,True
+Berapa lama waktu pengiriman ke Semarang? Terima kasih.,informasi_pengiriman,id,True
+"Halo, Di mana saya bisa mengirim keluhan ke tim support? Ya.",hubungi_layanan_pelanggan,id,True
+"Tolong, Kapan dana untuk transaksi ORD-5374 dikembalikan? Bisa dibantu?",pengembalian_dana,id,True
+"Tolong, Saya mau mengubah pesanan ORD-2087. Bisa dibantu?",ubah_pesanan,id,True
+"Permisi, Tolong arahkan saya ke layanan pelanggan. Mohon informasinya.",hubungi_layanan_pelanggan,id,True
+"Tolong, Apakah tersedia pengiriman ke Yogyakarta? Terima kasih.",informasi_pengiriman,id,True
+"Mohon bantuannya, Bagaimana proses pengembalian uang saya?",pengembalian_dana,id,True
+"Halo, Apakah ada nomor layanan pelanggan yang bisa dihubungi? Mohon informasinya.",hubungi_layanan_pelanggan,id,True
+"Permisi, Pembayaran saya gagal saat menggunakan kartu debit. Ya.",pembayaran_gagal,id,True
+Saya tidak bisa login ke akun saya. Bisa dibantu?,masalah_login,id,True
+"Mohon bantuannya, Metode pembayaran apa saja yang tersedia? Ya.",metode_pembayaran,id,True
+"Mohon bantuannya, Berapa biaya ongkir ke Makassar? Ya.",informasi_pengiriman,id,True
+"Mohon bantuannya, Bagaimana cara memilih metode pembayaran transfer bank?",metode_pembayaran,id,True
+"Tolong, Isi paket saya tidak cocok dengan detail pesanan ORD-3159. Terima kasih.",produk_tidak_sesuai,id,True
+"Permisi, Muncul pesan gagal ketika saya membayar pesanan. Mohon informasinya.",pembayaran_gagal,id,True
+"Halo, Saya tidak bisa menyelesaikan pembayaran e-wallet. Ya.",pembayaran_gagal,id,True
+"Permisi, Kenapa transaksi dengan e-wallet tidak berhasil? Bisa dibantu?",pembayaran_gagal,id,True
+"Permisi, Kenapa transaksi dengan transfer bank tidak berhasil? Mohon informasinya.",pembayaran_gagal,id,True
+"Permisi, Bagaimana cara cancel order ORD-1042? Terima kasih.",batalkan_pesanan,id,True
+"Tolong, Apakah pesanan ORD-4261 masih bisa dibatalkan? Ya.",batalkan_pesanan,id,True
+"Permisi, Saya mau mengubah pesanan ORD-1042. Bisa dibantu?",ubah_pesanan,id,True
+Saya ingin mengetahui estimasi pengiriman ke Makassar. Ya.,informasi_pengiriman,id,True
+"Tolong, Saya menerima produk cacat dari pesanan ORD-4261. Terima kasih.",produk_rusak,id,True
+"Halo, Berapa biaya ongkir ke Surabaya? Bisa dibantu?",informasi_pengiriman,id,True
+"Halo, Saya ingin mengajukan refund untuk pesanan ORD-3159.",pengembalian_dana,id,True
+"Mohon bantuannya, Metode pembayaran apa saja yang tersedia? Mohon informasinya.",metode_pembayaran,id,True
+"Tolong, Ada bagian yang rusak pada barang yang baru datang. Ya.",produk_rusak,id,True
+"Permisi, Kode verifikasi login tidak saya terima.",masalah_login,id,True
+"Tolong, Tolong cek status order saya yang nomor ORD-3159. Ya.",cek_status_pesanan,id,True
+"Halo, Kenapa saya selalu gagal masuk ke aplikasi? Mohon informasinya.",masalah_login,id,True
+"Mohon bantuannya, Kode verifikasi login tidak saya terima. Ya.",masalah_login,id,True
+Uang saya belum kembali setelah pembatalan ORD-2087. Terima kasih.,pengembalian_dana,id,True
+"Mohon bantuannya, Akun saya tidak bisa dibuka setelah memasukkan kata sandi.",masalah_login,id,True
+"Halo, Tolong batalkan transaksi dengan nomor ORD-2087. Terima kasih.",batalkan_pesanan,id,True
+"Tolong, Saya mau mengubah pesanan ORD-2087.",ubah_pesanan,id,True
+"Tolong, Tolong arahkan saya ke layanan pelanggan. Bisa dibantu?",hubungi_layanan_pelanggan,id,True
+"Mohon bantuannya, Saya lupa kata sandi, bagaimana cara masuk kembali?",masalah_login,id,True
+"Mohon bantuannya, Produk yang saya terima dalam kondisi rusak.",produk_rusak,id,True
+"Halo, Kurir apa yang bisa digunakan untuk mengirim ke Surabaya?",informasi_pengiriman,id,True
+"Halo, Bagaimana cara mengganti alamat email akun? Ya.",ubah_data_akun,id,True
+Ada bagian yang rusak pada barang yang baru datang. Ya.,produk_rusak,id,True
+Saya ingin mengetahui posisi pesanan ORD-2087. Terima kasih.,cek_status_pesanan,id,True
+"Halo, Saldo sudah terpotong tetapi pembayaran gagal. Ya.",pembayaran_gagal,id,True
+Apakah saya bisa membayar menggunakan transfer bank? Terima kasih.,metode_pembayaran,id,True
+"Mohon bantuannya, Saya menerima produk yang berbeda dari yang dibeli. Ya.",produk_tidak_sesuai,id,True
+"Mohon bantuannya, Pembayaran saya gagal saat menggunakan kartu debit. Ya.",pembayaran_gagal,id,True
+Metode pembayaran apa saja yang tersedia? Bisa dibantu?,metode_pembayaran,id,True
+"Halo, Apakah tersedia pengiriman ke Semarang?",informasi_pengiriman,id,True
+"Halo, Apakah ada nomor layanan pelanggan yang bisa dihubungi?",hubungi_layanan_pelanggan,id,True
+"Halo, Bagaimana cara memilih metode pembayaran kartu debit?",metode_pembayaran,id,True
+Pesanan ORD-1042 sekarang sudah sampai mana? Ya.,cek_status_pesanan,id,True
+Tolong bantu cek status refund transaksi ORD-3159. Terima kasih.,pengembalian_dana,id,True
+"Halo, Tolong arahkan saya ke layanan pelanggan. Mohon informasinya.",hubungi_layanan_pelanggan,id,True
+"Tolong, Saya ingin berbicara dengan petugas bantuan. Mohon informasinya.",hubungi_layanan_pelanggan,id,True
+Kode verifikasi login tidak saya terima. Terima kasih.,masalah_login,id,True
+"Permisi, Tolong batalkan transaksi dengan nomor ORD-4261. Ya.",batalkan_pesanan,id,True
+Saya menerima produk cacat dari pesanan ORD-4261.,produk_rusak,id,True
+"Halo, Isi paket saya tidak cocok dengan detail pesanan ORD-5374. Terima kasih.",produk_tidak_sesuai,id,True
+"Mohon bantuannya, Paket sampai, tetapi produknya tidak berfungsi. Terima kasih.",produk_rusak,id,True
+"Mohon bantuannya, Pembayaran saya gagal saat menggunakan kartu kredit. Terima kasih.",pembayaran_gagal,id,True
+Akun saya tidak bisa dibuka setelah memasukkan kata sandi. Ya.,masalah_login,id,True
+"Mohon bantuannya, Metode pembayaran apa saja yang tersedia?",metode_pembayaran,id,True
+"Permisi, Tolong arahkan saya ke layanan pelanggan. Bisa dibantu?",hubungi_layanan_pelanggan,id,True
+"Permisi, Pesanan ORD-4261 sekarang sudah sampai mana? Mohon informasinya.",cek_status_pesanan,id,True
+"Permisi, Apakah ada nomor layanan pelanggan yang bisa dihubungi? Mohon informasinya.",hubungi_layanan_pelanggan,id,True
+"Halo, Bagaimana cara menghubungi customer service? Ya.",hubungi_layanan_pelanggan,id,True
+"Halo, Barang yang datang tidak sesuai dengan pesanan. Ya.",produk_tidak_sesuai,id,True
+"Mohon bantuannya, Bagaimana cara memilih metode pembayaran e-wallet?",metode_pembayaran,id,True
+"Tolong, Saya ingin membatalkan pesanan ORD-5374.",batalkan_pesanan,id,True
+"Halo, Apakah tersedia pengiriman ke Medan? Bisa dibantu?",informasi_pengiriman,id,True
+Pembayaran dengan kartu kredit tersedia atau tidak? Mohon informasinya.,metode_pembayaran,id,True
+"Tolong, Tolong jelaskan cara mengubah nama profil saya. Bisa dibantu?",ubah_data_akun,id,True
+"Mohon bantuannya, Saya ingin mengetahui posisi pesanan ORD-1042. Mohon informasinya.",cek_status_pesanan,id,True
+"Tolong, Saya tidak bisa menyelesaikan pembayaran kartu kredit. Mohon informasinya.",pembayaran_gagal,id,True
+"Permisi, Saya ingin berbicara dengan petugas bantuan. Mohon informasinya.",hubungi_layanan_pelanggan,id,True
+"Tolong, Akun saya tidak bisa dibuka setelah memasukkan kata sandi. Terima kasih.",masalah_login,id,True
+"Halo, Bisakah saya mengganti jumlah barang di pesanan ORD-1042? Bisa dibantu?",ubah_pesanan,id,True
+"Mohon bantuannya, Bagaimana cara menghubungi customer service? Ya.",hubungi_layanan_pelanggan,id,True
+Saya tidak bisa login ke akun saya. Ya.,masalah_login,id,True
+"Permisi, Produk yang saya terima keliru, bagaimana solusinya? Bisa dibantu?",produk_tidak_sesuai,id,True
+Saya tidak bisa menyelesaikan pembayaran e-wallet. Bisa dibantu?,pembayaran_gagal,id,True
+"Halo, Saya mau mengubah pesanan ORD-2087. Bisa dibantu?",ubah_pesanan,id,True
+"Permisi, Uang saya belum kembali setelah pembatalan ORD-2087.",pengembalian_dana,id,True
+"Halo, Metode pembayaran apa saja yang tersedia? Ya.",metode_pembayaran,id,True
+"Tolong, Barang yang datang tidak sesuai dengan pesanan. Bisa dibantu?",produk_tidak_sesuai,id,True
+"Tolong, Saya menerima produk yang berbeda dari yang dibeli. Terima kasih.",produk_tidak_sesuai,id,True
+"Permisi, Saya ingin berbicara dengan petugas bantuan. Bisa dibantu?",hubungi_layanan_pelanggan,id,True
+"Halo, Tolong bantu cek status refund transaksi ORD-4261. Terima kasih.",pengembalian_dana,id,True
+"Tolong, Di mana saya bisa mengirim keluhan ke tim support? Bisa dibantu?",hubungi_layanan_pelanggan,id,True
+"Permisi, Berapa lama waktu pengiriman ke Surabaya? Mohon informasinya.",informasi_pengiriman,id,True
+"Mohon bantuannya, Ada bagian yang rusak pada barang yang baru datang. Terima kasih.",produk_rusak,id,True
+"Halo, Muncul pesan gagal ketika saya membayar pesanan. Bisa dibantu?",pembayaran_gagal,id,True
+"Halo, Pembayaran saya gagal saat menggunakan kartu debit. Ya.",pembayaran_gagal,id,True
+"Mohon bantuannya, Saya ingin mengetahui estimasi pengiriman ke Bandung.",informasi_pengiriman,id,True
+"Mohon bantuannya, Tolong jelaskan cara mengubah nama profil saya. Ya.",ubah_data_akun,id,True
+"Halo, Saya tidak jadi membeli, mohon batalkan order ORD-1042.",batalkan_pesanan,id,True
+"Mohon bantuannya, Saya ingin mengajukan refund untuk pesanan ORD-2087. Ya.",pengembalian_dana,id,True
+"Mohon bantuannya, Bisakah saya mengganti jumlah barang di pesanan ORD-2087? Terima kasih.",ubah_pesanan,id,True
+"Halo, Saya ingin mengajukan refund untuk pesanan ORD-3159. Mohon informasinya.",pengembalian_dana,id,True
+"Permisi, Saya ingin tahu pilihan pembayaran di aplikasi. Terima kasih.",metode_pembayaran,id,True
+"Permisi, Saya ingin membatalkan pesanan ORD-4261. Ya.",batalkan_pesanan,id,True
+"Tolong, Bagaimana cara mengganti alamat email akun? Terima kasih.",ubah_data_akun,id,True
+"Mohon bantuannya, Saya ingin mengajukan refund untuk pesanan ORD-2087. Bisa dibantu?",pengembalian_dana,id,True
+"Halo, Ada bagian yang rusak pada barang yang baru datang. Ya.",produk_rusak,id,True
+"Mohon bantuannya, Saya menerima produk cacat dari pesanan ORD-2087. Ya.",produk_rusak,id,True
+"Permisi, Saya menerima produk cacat dari pesanan ORD-3159. Mohon informasinya.",produk_rusak,id,True
+"Permisi, Produk yang saya terima keliru, bagaimana solusinya? Ya.",produk_tidak_sesuai,id,True
+"Tolong, Berapa biaya ongkir ke Semarang? Mohon informasinya.",informasi_pengiriman,id,True
+"Tolong, Bagaimana cara memilih metode pembayaran QRIS? Ya.",metode_pembayaran,id,True
+"Halo, Bagaimana proses pengembalian uang saya? Bisa dibantu?",pengembalian_dana,id,True
+"Mohon bantuannya, Bagaimana cara memilih metode pembayaran QRIS? Bisa dibantu?",metode_pembayaran,id,True
+"Permisi, Saya ingin mengajukan refund untuk pesanan ORD-6480. Bisa dibantu?",pengembalian_dana,id,True
+"Mohon bantuannya, Saya menerima produk yang berbeda dari yang dibeli. Mohon informasinya.",produk_tidak_sesuai,id,True
+Berapa lama waktu pengiriman ke Bandung? Ya.,informasi_pengiriman,id,True
+"Tolong, Kenapa saya selalu gagal masuk ke aplikasi? Bisa dibantu?",masalah_login,id,True
+"Tolong, Bagaimana cara cek status pesanan ORD-1042? Ya.",cek_status_pesanan,id,True
+"Permisi, Kapan dana untuk transaksi ORD-2087 dikembalikan? Ya.",pengembalian_dana,id,True
+"Permisi, Apakah pesanan ORD-3159 masih bisa diedit? Terima kasih.",ubah_pesanan,id,True
+"Tolong, Apakah ada nomor layanan pelanggan yang bisa dihubungi? Ya.",hubungi_layanan_pelanggan,id,True
+"Mohon bantuannya, Pembayaran dengan QRIS tersedia atau tidak?",metode_pembayaran,id,True
+"Halo, Saya ingin mengetahui estimasi pengiriman ke Medan. Ya.",informasi_pengiriman,id,True
+"Mohon bantuannya, Saya tidak bisa login ke akun saya. Terima kasih.",masalah_login,id,True
+"Permisi, Pembayaran saya gagal saat menggunakan QRIS. Bisa dibantu?",pembayaran_gagal,id,True
+"Permisi, Saya lupa kata sandi, bagaimana cara masuk kembali?",masalah_login,id,True
+"Permisi, Saya ingin mengetahui estimasi pengiriman ke Medan.",informasi_pengiriman,id,True
+Tolong batalkan transaksi dengan nomor ORD-3159. Terima kasih.,batalkan_pesanan,id,True
+"Permisi, Tolong batalkan transaksi dengan nomor ORD-1042. Ya.",batalkan_pesanan,id,True
+"Mohon bantuannya, Uang saya belum kembali setelah pembatalan ORD-4261. Mohon informasinya.",pengembalian_dana,id,True
+"Tolong, Pesanan ORD-2087 sekarang sudah sampai mana? Bisa dibantu?",cek_status_pesanan,id,True
+"Permisi, Saya ingin tahu pilihan pembayaran di aplikasi. Mohon informasinya.",metode_pembayaran,id,True
+Kapan dana untuk transaksi ORD-1042 dikembalikan? Bisa dibantu?,pengembalian_dana,id,True
+"Tolong, Apakah saya bisa membayar menggunakan QRIS? Mohon informasinya.",metode_pembayaran,id,True
+"Tolong, Saya tidak jadi membeli, mohon batalkan order ORD-4261.",batalkan_pesanan,id,True
+"Tolong, Bagaimana cara memilih metode pembayaran kartu kredit? Ya.",metode_pembayaran,id,True
+"Halo, Saya salah memilih produk untuk pesanan ORD-3159, bagaimana mengubahnya? Bisa dibantu?",ubah_pesanan,id,True
+"Permisi, Pesanan ORD-5374 sekarang sudah sampai mana? Ya.",cek_status_pesanan,id,True
+"Halo, Tolong bantu revisi detail order ORD-2087. Bisa dibantu?",ubah_pesanan,id,True
+"Halo, Kurir apa yang bisa digunakan untuk mengirim ke Yogyakarta?",informasi_pengiriman,id,True
+"Halo, Kapan dana untuk transaksi ORD-3159 dikembalikan? Bisa dibantu?",pengembalian_dana,id,True
+"Mohon bantuannya, Apakah pesanan ORD-6480 masih bisa dibatalkan? Terima kasih.",batalkan_pesanan,id,True
+"Mohon bantuannya, Tolong bantu revisi detail order ORD-3159. Ya.",ubah_pesanan,id,True
+"Tolong, Tolong bantu cek status refund transaksi ORD-3159. Mohon informasinya.",pengembalian_dana,id,True
+"Mohon bantuannya, Bagaimana cara mengganti alamat email akun? Bisa dibantu?",ubah_data_akun,id,True
+"Tolong, Apakah tersedia pengiriman ke Semarang? Ya.",informasi_pengiriman,id,True
+Kenapa transaksi dengan kartu debit tidak berhasil? Mohon informasinya.,pembayaran_gagal,id,True
+"Permisi, Tolong batalkan transaksi dengan nomor ORD-4261. Bisa dibantu?",batalkan_pesanan,id,True
+"Tolong, Berapa lama waktu pengiriman ke Makassar? Terima kasih.",informasi_pengiriman,id,True
+"Mohon bantuannya, Barang datang pecah dan tidak bisa digunakan. Terima kasih.",produk_rusak,id,True
+"Tolong, Saya tidak bisa menyelesaikan pembayaran QRIS. Mohon informasinya.",pembayaran_gagal,id,True
+"Mohon bantuannya, Tolong jelaskan cara mengubah nama profil saya. Bisa dibantu?",ubah_data_akun,id,True
+"Permisi, Saya salah memilih produk untuk pesanan ORD-2087, bagaimana mengubahnya?",ubah_pesanan,id,True
+Warna produk yang dikirim tidak sesuai deskripsi. Mohon informasinya.,produk_tidak_sesuai,id,True
+"Halo, Saya ingin mengetahui posisi pesanan ORD-6480. Mohon informasinya.",cek_status_pesanan,id,True
+"Permisi, Saya perlu mengganti data profil di aplikasi. Mohon informasinya.",ubah_data_akun,id,True
+"Mohon bantuannya, Kode verifikasi login tidak saya terima. Mohon informasinya.",masalah_login,id,True
+"Tolong, Bisakah saya mengganti jumlah barang di pesanan ORD-1042? Bisa dibantu?",ubah_pesanan,id,True
+"Halo, Saya ingin memperbarui nomor telepon yang terdaftar. Terima kasih.",ubah_data_akun,id,True
+Bisakah saya mengganti jumlah barang di pesanan ORD-3159? Bisa dibantu?,ubah_pesanan,id,True
+"Mohon bantuannya, Tolong cek status order saya yang nomor ORD-6480. Ya.",cek_status_pesanan,id,True
+"Halo, Saya ingin membatalkan pesanan ORD-6480. Terima kasih.",batalkan_pesanan,id,True
+"Permisi, Saya menerima produk yang berbeda dari yang dibeli. Mohon informasinya.",produk_tidak_sesuai,id,True
+"Permisi, Berapa biaya ongkir ke Semarang? Mohon informasinya.",informasi_pengiriman,id,True
+Produk yang saya terima dalam kondisi rusak.,produk_rusak,id,True
+"Tolong, Tolong bantu cek status refund transaksi ORD-6480. Terima kasih.",pengembalian_dana,id,True
+"Mohon bantuannya, Saya salah memilih produk untuk pesanan ORD-2087, bagaimana mengubahnya?",ubah_pesanan,id,True
+"Halo, Apakah pesanan ORD-6480 masih bisa dibatalkan? Ya.",batalkan_pesanan,id,True
+"Permisi, Saya ingin membatalkan pesanan ORD-3159. Bisa dibantu?",batalkan_pesanan,id,True
+"Halo, Saya ingin memperbarui nomor telepon yang terdaftar. Bisa dibantu?",ubah_data_akun,id,True
+"Halo, Produk yang saya terima dalam kondisi rusak.",produk_rusak,id,True
+"Permisi, Bagaimana cara cek status pesanan ORD-2087?",cek_status_pesanan,id,True
+"Halo, Bisakah saya mengganti jumlah barang di pesanan ORD-3159?",ubah_pesanan,id,True
+"Mohon bantuannya, Saya ingin membatalkan pesanan ORD-5374. Bisa dibantu?",batalkan_pesanan,id,True
+"Mohon bantuannya, Saya ingin memperbarui nomor telepon yang terdaftar. Terima kasih.",ubah_data_akun,id,True
+"Halo, Saya lupa kata sandi, bagaimana cara masuk kembali? Bisa dibantu?",masalah_login,id,True
+Saya ingin berbicara dengan petugas bantuan. Ya.,hubungi_layanan_pelanggan,id,True
+"Halo, Kurir apa yang bisa digunakan untuk mengirim ke Bandung? Ya.",informasi_pengiriman,id,True
+Bagaimana cara menghubungi customer service? Terima kasih.,hubungi_layanan_pelanggan,id,True
+Kapan dana untuk transaksi ORD-3159 dikembalikan? Mohon informasinya.,pengembalian_dana,id,True
+Saldo sudah terpotong tetapi pembayaran gagal. Bisa dibantu?,pembayaran_gagal,id,True
+"Tolong, Saya salah memilih produk untuk pesanan ORD-1042, bagaimana mengubahnya?",ubah_pesanan,id,True
+"Tolong, Tolong bantu revisi detail order ORD-5374. Ya.",ubah_pesanan,id,True
+"Halo, Pembayaran saya gagal saat menggunakan QRIS.",pembayaran_gagal,id,True
+Saya tidak bisa login ke akun saya. Mohon informasinya.,masalah_login,id,True
+"Halo, Saya salah memilih produk untuk pesanan ORD-3159, bagaimana mengubahnya?",ubah_pesanan,id,True
+"Halo, Apakah alamat akun bisa diperbarui? Mohon informasinya.",ubah_data_akun,id,True
+"Mohon bantuannya, Tolong bantu cek status refund transaksi ORD-6480.",pengembalian_dana,id,True
+"Tolong, Apakah alamat akun bisa diperbarui? Ya.",ubah_data_akun,id,True
+"Tolong, Saya ingin memperbarui nomor telepon yang terdaftar.",ubah_data_akun,id,True
+"Halo, Pembayaran dengan virtual account tersedia atau tidak? Mohon informasinya.",metode_pembayaran,id,True
+Berapa lama waktu pengiriman ke Bandung? Bisa dibantu?,informasi_pengiriman,id,True
+Barang datang pecah dan tidak bisa digunakan. Mohon informasinya.,produk_rusak,id,True
+"Mohon bantuannya, Pesanan ORD-3159 sekarang sudah sampai mana?",cek_status_pesanan,id,True
+Kode verifikasi login tidak saya terima. Ya.,masalah_login,id,True
+Tolong bantu revisi detail order ORD-2087. Ya.,ubah_pesanan,id,True
+"Permisi, Pembayaran dengan kartu kredit tersedia atau tidak? Bisa dibantu?",metode_pembayaran,id,True
+"Produk yang saya terima keliru, bagaimana solusinya? Bisa dibantu?",produk_tidak_sesuai,id,True
+Saya ingin membatalkan pesanan ORD-5374. Bisa dibantu?,batalkan_pesanan,id,True
+"Permisi, Saya mau mengubah pesanan ORD-2087. Bisa dibantu?",ubah_pesanan,id,True
+"Mohon bantuannya, Apakah tersedia pengiriman ke Makassar? Mohon informasinya.",informasi_pengiriman,id,True
+"Saya salah memilih produk untuk pesanan ORD-4261, bagaimana mengubahnya? Bisa dibantu?",ubah_pesanan,id,True
+"Saya tidak jadi membeli, mohon batalkan order ORD-1042. Ya.",batalkan_pesanan,id,True
+"Mohon bantuannya, Saya perlu mengganti data profil di aplikasi. Bisa dibantu?",ubah_data_akun,id,True
+"Tolong, Kode verifikasi login tidak saya terima. Mohon informasinya.",masalah_login,id,True
+"Tolong, Bagaimana cara menghubungi customer service? Mohon informasinya.",hubungi_layanan_pelanggan,id,True
+"Halo, Saya perlu mengganti data profil di aplikasi. Bisa dibantu?",ubah_data_akun,id,True
+"Tolong, Saya ingin mengajukan refund untuk pesanan ORD-6480. Mohon informasinya.",pengembalian_dana,id,True
+"Mohon bantuannya, Saya tidak bisa login ke akun saya. Ya.",masalah_login,id,True
+"Tolong, Tolong bantu revisi detail order ORD-2087. Terima kasih.",ubah_pesanan,id,True
+Barang yang datang tidak sesuai dengan pesanan. Bisa dibantu?,produk_tidak_sesuai,id,True
+"Saya tidak jadi membeli, mohon batalkan order ORD-3159. Mohon informasinya.",batalkan_pesanan,id,True
+"Halo, Apakah saya bisa membayar menggunakan virtual account? Mohon informasinya.",metode_pembayaran,id,True
+"Tolong, Saya ingin mengetahui posisi pesanan ORD-5374. Terima kasih.",cek_status_pesanan,id,True
+"Halo, Saya lupa kata sandi, bagaimana cara masuk kembali? Mohon informasinya.",masalah_login,id,True
+"Mohon bantuannya, Uang saya belum kembali setelah pembatalan ORD-5374. Bisa dibantu?",pengembalian_dana,id,True
+"Permisi, Pesanan ORD-5374 sekarang sudah sampai mana? Terima kasih.",cek_status_pesanan,id,True
+"Mohon bantuannya, Saya ingin berbicara dengan petugas bantuan. Mohon informasinya.",hubungi_layanan_pelanggan,id,True
+Bagaimana cara menghubungi customer service? Ya.,hubungi_layanan_pelanggan,id,True
+Saya tidak bisa menyelesaikan pembayaran QRIS. Bisa dibantu?,pembayaran_gagal,id,True
+"Permisi, Tolong bantu revisi detail order ORD-1042.",ubah_pesanan,id,True
+"Halo, Bisa bantu lihat perkembangan pesanan ORD-3159? Ya.",cek_status_pesanan,id,True
+"Mohon bantuannya, Ada bagian yang rusak pada barang yang baru datang.",produk_rusak,id,True
+"Mohon bantuannya, Di mana saya bisa mengirim keluhan ke tim support? Bisa dibantu?",hubungi_layanan_pelanggan,id,True
+"Halo, Apakah saya bisa membayar menggunakan e-wallet? Bisa dibantu?",metode_pembayaran,id,True
+"Mohon bantuannya, Pembayaran dengan QRIS tersedia atau tidak? Terima kasih.",metode_pembayaran,id,True
+"Tolong, Bisa bantu lihat perkembangan pesanan ORD-1042? Ya.",cek_status_pesanan,id,True
+"Permisi, Bisakah saya mengganti jumlah barang di pesanan ORD-3159?",ubah_pesanan,id,True
